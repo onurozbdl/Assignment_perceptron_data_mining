@@ -144,18 +144,6 @@ The detailed assignment report is available in the `report/` folder:
 
 [DataMining_Assignment2_Report.pdf](./report/DataMining_Assignment2_Report.pdf)
 
-## CV Summary
-
-This project can be listed on a CV as:
-
-**Perceptron-Based Classification Experiments | Python, NumPy, Scikit-learn**
-
-- Implemented the Perceptron algorithm from scratch
-- Designed experiments using synthetic noisy datasets
-- Analyzed the effects of feature noise and label noise on classification performance
-- Applied the model to the Iris dataset for binary classification
-- Visualized decision boundaries and error trends using Matplotlib
-
 ## Future Improvements
 
 - Add Logistic Regression and SVM comparisons
