@@ -85,29 +85,6 @@ While working on this assignment, I learned:
 - NumPy
 - Matplotlib
 - Scikit-learn
-
-## Project Structure
-
-```text
-perceptron-data-mining-assignment/
-│
-├── README.md
-├── requirements.txt
-├── main.py
-├── perceptron.py
-├── utils.py
-│
-├── experiments/
-│   ├── __init__.py
-│   ├── noise_variance.py
-│   ├── label_noise.py
-│   └── iris_classification.py
-│
-├── outputs/
-│   └── .gitkeep
-│
-└── report/
-    └── DataMining_Assignment2_Report.pdf
 ```
 
 ## Installation
